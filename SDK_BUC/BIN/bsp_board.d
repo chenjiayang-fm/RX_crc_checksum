@@ -1,0 +1,15 @@
+.\bin\bsp_board.o: SRC\Boards\BSP_Board.c
+.\bin\bsp_board.o: ..\COMMON_SRC\BSP\BSP.h
+.\bin\bsp_board.o: .\SRC\Boards\bsp_board_defs.h
+.\bin\bsp_board.o: .\SRC\Boards\bsp_driver_defs.h
+.\bin\bsp_board.o: .\SRC\Boards\bsp_config.h
+.\bin\bsp_board.o: .\SRC\Boards\bsp_select.h
+.\bin\bsp_board.o: .\SRC\Boards\bsp_SNCC71_TP2915_AHD_RX.h
+.\bin\bsp_board.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\bsp_board.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\bsp_board.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\bsp_board.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\bsp_board.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\bsp_board.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\bsp_board.o: .\SRC\APP\APP_CFG.h
+.\bin\bsp_board.o: .\SRC\APP\APP_CFG_SEL.h

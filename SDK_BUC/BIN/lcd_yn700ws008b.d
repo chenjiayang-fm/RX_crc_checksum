@@ -1,0 +1,16 @@
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\LCD\LCD_YN700WS008B.c
+.\bin\lcd_yn700ws008b.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+.\bin\lcd_yn700ws008b.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\LCD\LCD.h
+.\bin\lcd_yn700ws008b.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdbool.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\LCD\LCD_TYPE.h
+.\bin\lcd_yn700ws008b.o: .\SRC\Boards\bsp_select.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\INTC\INTC.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\CMSIS\_510PF.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\CMSIS\system__510PF.h
+.\bin\lcd_yn700ws008b.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stddef.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\CMSIS\Retarget.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\CMSIS\rtos\cmsis_os.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\LCD\LCD_AHD_TP2915.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\LCD\LCD_TV.h
+.\bin\lcd_yn700ws008b.o: ..\COMMON_SRC\Timer\TIMER.h
